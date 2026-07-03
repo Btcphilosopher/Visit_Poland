@@ -1,0 +1,6 @@
+{
+  "name": "Visit Poland",
+  "description": "Discover beautiful and affordable destinations in Poland with our budget travel guide, offering bilingual guides, trip planners, and interactive local tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
